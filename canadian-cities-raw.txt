@@ -1,0 +1,100 @@
+1: 100 Mile House, British Columbia
+2: 108 Mile House, British Columbia
+3: 108 Mile Ranch, British Columbia
+4: 150 Mile House, British Columbia
+5: Abbey, Saskatchewan
+6: Abbotsford, British Columbia
+7: Aberarder, Ontario
+8: Abercorn, Quebec
+9: Aberdeen, Saskatchewan
+10: Abernethy, Saskatchewan
+11: Abitibi Canyon, Ontario
+12: Acadia Valley, Alberta
+13: Acme, Alberta
+14: Acton, Ontario
+15: Acton Vale, Quebec
+16: Adamsville, Quebec
+17: Adolphustown, Ontario
+18: Advocate Harbour, Nova Scotia
+19: Agassiz, British Columbia
+20: Agassiz Provincial Forest, Manitoba
+21: Aguanish, Quebec
+22: Ahousat, British Columbia
+23: Ailsa Craig, Ontario
+24: Airdrie, Alberta
+25: Ajax, Ontario
+26: Aklavik, Northwest Territories
+27: Alameda, Saskatchewan
+28: Alban, Ontario
+29: Albanel, Quebec
+30: Albert, New Brunswick
+31: Albert Mines, New Brunswick
+32: Alberta Beach, Alberta
+33: Alberton, Prince Edward Island
+34: Alder Flats, Alberta
+35: Aldergrove, British Columbia
+36: Alderville First Nation, Ontario
+37: Alert Bay, British Columbia
+38: Alexander, Manitoba
+39: Alexandria, Ontario
+40: Alexis Creek, British Columbia
+41: Alfred, Ontario
+42: Algoma Mills, Ontario
+43: Alida, Saskatchewan
+44: Alix, Alberta
+45: Alkali Lake, British Columbia
+46: Allan, Saskatchewan
+47: Allardville, New Brunswick
+48: Alliance, Alberta
+49: Alliston, Ontario
+50: Alma, New Brunswick
+51: Alma, Quebec
+52: Almonte, Ontario
+53: Alonsa, Manitoba
+54: Alouette, Quebec
+55: Alsask, Saskatchewan
+56: Altario, Alberta
+57: Altona, Manitoba
+58: Alvena, Saskatchewan
+59: Alvinston, Ontario
+60: Amherst, Nova Scotia
+61: Amherstburg, Ontario
+62: Amos, Quebec
+63: Amqui, Quebec
+64: Ancaster, Ontario
+65: Andrew, Alberta
+66: Aneroid, Saskatchewan
+67: Angliers, Quebec
+68: Angus, Ontario
+69: Anjou, Quebec
+70: Annapolis Royal, Nova Scotia
+71: Anse-Saint-Jean, Quebec
+72: Antigonish, Nova Scotia
+73: Anzac, Alberta
+74: Appleton, Newfoundland
+75: Apsley, Ontario
+76: Arborfield, Saskatchewan
+77: Arborg, Manitoba
+78: Archerwill, Saskatchewan
+79: Arcola, Saskatchewan
+80: Arden, Ontario
+81: Ardrossan, Alberta
+82: Argentia, Newfoundland
+83: Argyle, Nova Scotia
+84: Arichat, Nova Scotia
+85: Arkell, Ontario
+86: Arkona, Ontario
+87: Armagh, Quebec
+88: Armstrong, British Columbia
+89: Armstrong, Ontario
+90: Arnold`s Cove, Newfoundland
+91: Arnprior, Ontario
+92: Arrowwood, Alberta
+93: Arthur, Ontario
+94: Arundel, Quebec
+95: Arviat, Nunavut
+96: Asbestos, Quebec
+97: Ascot, Quebec
+98: Ascot Corner, Quebec
+99: Ashcroft, British Columbia
+100: Ashern, Manitoba

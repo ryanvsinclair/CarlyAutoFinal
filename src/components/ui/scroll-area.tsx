@@ -3,12 +3,20 @@ import * as ScrollAreaPrimitive from "@radix-ui/react-scroll-area";
 
 import { cn } from "../../lib/utils";
 
+/**
+ * CRITICAL: Do not call setState inside ref callbacks in this component.
+ * Causes infinite loop with @radix-ui/react-compose-refs via safelyDetachRef.
+ * Always use useRef for DOM node storage, never useState.
+ */
 const ScrollArea = React.forwardRef<
   React.ElementRef<typeof ScrollAreaPrimitive.Root>,
-  React.ComponentPropsWithoutRef<typeof ScrollAreaPrimitive.Root>
->(({ className, children, ...props }, ref) => (
+  React.ComponentPropsWithoutRef<typeof ScrollAreaPrimitive.Root> & {
+    id?: string;
+  }
+>(({ className, children, id, ...props }, ref) => (
   <ScrollAreaPrimitive.Root
     ref={ref}
+    id={id}
     className={cn("relative overflow-hidden", className)}
     {...props}
   >
